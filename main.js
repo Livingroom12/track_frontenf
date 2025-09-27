@@ -86,7 +86,7 @@ let endTime = null;
         isPaused = false;
 
         try {
-          const response = await fetch('https://kiglobals.com/api/timelog/start', {
+          const response = await fetch('http://127.0.0.1:8000/api/timelog/start', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -123,7 +123,7 @@ let endTime = null;
           console.log("🛑 Screenshot paused.");
         }
         try {
-          const response = await fetch('https://kiglobals.com/api/timelog/pause', {
+          const response = await fetch('http://127.0.0.1:8000/api/timelog/pause', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({
